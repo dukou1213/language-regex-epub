@@ -80,5 +80,5 @@
     '(\d)\s\s':r'\1&#160;&#160;',
     '(\d)<strong>\s\s':r'\1&#160;&#160;<strong>',
 ## 信神必须进入的真理实际 ##
-    '<p>(?:<strong>)?(Cuvinte din Biblie|Cuvintele lui Dumnezeu din Biblie|Cuvintele lui Dumnezeu Atotputernic al zilelor de pe urmă|Filme similare|Fragmente din filme similare|Videoclipuri similare|Mărturii similare bazate pe experiențe|Predici similare|Imnuri similare)\s*(?:</strong>)?</p>':r'<p class="heading-3">\1</p>',
+    '<p>(?:<strong>)?(Cuvinte din Biblie|Cuvintele lui Dumnezeu din Biblie|Cuvintele lui Dumnezeu Atotputernic al zilelor de pe urmă|Filme pe aceeași temă|Fragmente din filme pe aceeași temă|Videoclipuri pe aceeași temă|Mărturii bazate pe experiențe pe aceeași temă|Predici pe aceeași temă|Imnuri pe aceeași temă)\s*(?:</strong>)?</p>':r'<p class="heading-3">\1</p>',
 }
