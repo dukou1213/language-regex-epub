@@ -36,6 +36,8 @@
 ## 单独一行摘自 ##
     '<p>(Trích\stừ\s.*)</p>':r'<p class="from">\1</p>',
     '<p>(Trích\stừ\s.*)</p>':r'<p class="from">\1</p>',
+    '<p>(–\s[^<]*?Lời,\sQuyển[^<]*)</p>':r'<p class="from">\1</p>',
+    '<p>(Lời,\sQuyển\s\d+\s–[^<]*)</p>':r'<p class="from">\1</p>',
 ## 段落内摘自 ##
     '((?:</strong>)?[”’]\s+)(?<!from-inline">)(\([^<>]{0,300}?Lời, Quyển[^<>]{0,300}?\)[”\)]*)':r'\1<span class="from-inline">\2</span>',
     '([”’]\s+)(?<!from-inline">)(\([^“<>]*?\d+[\d:-]*?\)+)':r'\1<span class="from-inline">\2</span>',
@@ -45,6 +47,8 @@
     '<p>(?:<strong>)?(Lời\sĐức\sChúa\sTrời\scó\sliên\squan:)(?:</strong>)?</p>':r'<p class="heading-3">\1</p>',
 ## 参考讲道交通 ##
     '<p>(?:<strong>)?(Những\strích\sdẫn\stừ\sbài\sgiảng\svà\sbuổi\sthông\scông\sđể\stham\skhảo:)(?:</strong>)?</p>':r'<p class="heading-3">\1</p>',
+## 末世全能神的话语 / 圣经中神的话 / 圣经中的话 / 相关诗歌 / 相关电影片段 / 相关电影 / 相关经历见证 / 相关讲章 / 相关视频 ##
+    '<p>(?:<strong>)?(Lời\sĐức\sChúa\sTrời\sToàn\sNăng\strong\sthời\skỳ\ssau\srốt|Lời\sĐức\sChúa\sTrời\stừ\sKinh\sThánh|Lời\stừ\sKinh\sThánh|Thánh\sca\sliên\squan|Trích\sđoạn\sphim\sliên\squan|Bộ\sphim\sliên\squan|Lời\schứng\strải\snghiệm\sliên\squan|Bài\sgiảng\sđạo\sliên\squan|Video\sliên\squan):?\s*(?:</strong>)?</p>':r'<p class="heading-3">\1</p>',
 ## 摘选全篇神话语 ##
     '<p>(?:<strong>)?(.*?)(?:</strong>)?</p>\n<p>(?:<strong>)?(\(Trích\stuyển\schọn\schương\slời\sĐức\sChúa\sTrời\))(?:</strong>)?</p>':r'<h4 class="sigil_not_in_toc">\1</h4>\n<p class="heading-4">\2</p>',
 ## 问题長標題 ##
